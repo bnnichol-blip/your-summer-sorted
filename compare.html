@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Summer Sorted — Brand Directions</title>
+<style>
+  :root {
+    --ink: #161616;
+    --paper: #f7f4ee;
+    --rule: #e3ddd2;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); font-family: 'Helvetica Neue', system-ui, -apple-system, sans-serif; }
+  header {
+    padding: 56px 48px 32px;
+    border-bottom: 1px solid var(--rule);
+  }
+  header h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.02em; font-weight: 700; }
+  header p { margin: 0; font-size: 14px; opacity: 0.65; max-width: 720px; line-height: 1.6; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+  @media (max-width: 1100px) {
+    .grid { grid-template-columns: 1fr; }
+    header { padding: 32px 24px 24px; }
+  }
+  .col {
+    padding: 32px;
+    border-right: 1px solid var(--rule);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .col:last-child { border-right: none; }
+  .col-head { display: flex; align-items: baseline; gap: 12px; }
+  .col-letter { font-family: 'Times New Roman', Georgia, serif; font-size: 56px; font-weight: 400; line-height: 1; }
+  .col-name { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
+  .col-tag { font-size: 12px; opacity: 0.6; margin-top: 4px; }
+  .col-blurb { font-size: 13px; line-height: 1.55; opacity: 0.78; margin: 0 0 8px; }
+  .asset {
+    border: 1px solid var(--rule);
+    background: white;
+    overflow: hidden;
+  }
+  .asset img { display: block; width: 100%; height: auto; }
+  .asset-label {
+    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+    opacity: 0.5; padding: 8px 12px; border-top: 1px solid var(--rule);
+    background: #fafafa;
+  }
+  .palette {
+    display: flex; gap: 0; margin-top: 4px;
+    border: 1px solid var(--rule);
+    overflow: hidden;
+  }
+  .swatch {
+    flex: 1; aspect-ratio: 4/1; display: flex; align-items: flex-end;
+    padding: 4px 6px; font-size: 9px; font-family: monospace;
+    color: rgba(255,255,255,0.85);
+  }
+  .swatch.light { color: rgba(0,0,0,0.55); }
+  .type-pair { font-size: 12px; margin-top: 4px; opacity: 0.78; line-height: 1.5; }
+  .type-pair strong { display: block; opacity: 1; font-size: 13px; margin-bottom: 2px; }
+  .pick {
+    margin-top: auto;
+    padding: 14px 16px;
+    border: 1px solid var(--ink);
+    text-align: center;
+    font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600;
+    text-decoration: none; color: var(--ink); background: transparent;
+    transition: all 0.15s ease;
+  }
+  .pick:hover { background: var(--ink); color: var(--paper); }
+  footer {
+    padding: 32px 48px 48px;
+    border-top: 1px solid var(--rule);
+    font-size: 12px; opacity: 0.55; line-height: 1.6;
+  }
+  footer code { background: #ece7dc; padding: 2px 5px; border-radius: 3px; font-size: 11px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Your Summer Sorted — Brand Directions</h1>
+  <p>Three distinct aesthetic worldviews for the summer drop-ship brand. Each direction is a complete vibe — palette, typography, mood, product photography style — not a reskin of the others. Pick one, the next Claude window builds the live site from the chosen direction's full asset suite.</p>
+</header>
+
+<div class="grid">
+
+  <!-- ===================== A. RETRO SURF ===================== -->
+  <div class="col">
+    <div class="col-head">
+      <div class="col-letter">A</div>
+      <div>
+        <div class="col-name">Sun-Bleached Retro Surf</div>
+        <div class="col-tag">70s California · faded film · screen-printed</div>
+      </div>
+    </div>
+    <p class="col-blurb">Warm nostalgic California. Talks to people who summer at the lake, drive station wagons in their mind, want their swim trunks to feel like they were already worn for a decade. Strong personality, polarizing in a good way.</p>
+
+    <div class="asset"><img src="assets/A1_retro_logo.jpeg" alt="Retro logo"><div class="asset-label">Logo / Wordmark</div></div>
+    <div class="asset"><img src="assets/A2_retro_hero.jpeg" alt="Retro hero"><div class="asset-label">Hero / Homepage Banner</div></div>
+    <div class="asset"><img src="assets/A3_retro_flatlay.jpeg" alt="Retro flatlay"><div class="asset-label">Lifestyle Flatlay / Category Tile</div></div>
+
+    <div>
+      <div class="palette">
+        <div class="swatch" style="background:#d9533a">#D9533A</div>
+        <div class="swatch" style="background:#c98a2b">#C98A2B</div>
+        <div class="swatch" style="background:#1f3a5f">#1F3A5F</div>
+        <div class="swatch light" style="background:#f3ead8">#F3EAD8</div>
+      </div>
+      <div class="type-pair">
+        <strong>Display:</strong> Cooper Std Black Italic · Recoleta Bold · or Beastly
+        <br><strong>Body:</strong> ABC Diatype · Söhne · Inter Tight
+      </div>
+    </div>
+
+    <a class="pick" href="#">Pick Direction A</a>
+  </div>
+
+  <!-- ===================== B. EDITORIAL MINIMAL ===================== -->
+  <div class="col">
+    <div class="col-head">
+      <div class="col-letter">B</div>
+      <div>
+        <div class="col-name">Coastal Editorial Minimal</div>
+        <div class="col-tag">Aesop · The Row · Goop · soft luxury</div>
+      </div>
+    </div>
+    <p class="col-blurb">Quiet, considered, premium. Talks to people who buy linen, drink natural wine, want their sunscreen to look good on a marble tray. Higher margin, lower volume — but the brand reads "well-curated boutique" not "Amazon storefront."</p>
+
+    <div class="asset"><img src="assets/B1_minimal_logo.jpeg" alt="Minimal logo"><div class="asset-label">Logo / Wordmark</div></div>
+    <div class="asset"><img src="assets/B2_minimal_hero.jpeg" alt="Minimal hero"><div class="asset-label">Hero / Homepage Banner</div></div>
+    <div class="asset"><img src="assets/B3_minimal_flatlay.jpeg" alt="Minimal flatlay"><div class="asset-label">Lifestyle Flatlay / Category Tile</div></div>
+
+    <div>
+      <div class="palette">
+        <div class="swatch" style="background:#1c2e4a">#1C2E4A</div>
+        <div class="swatch light" style="background:#d8c9a8">#D8C9A8</div>
+        <div class="swatch light" style="background:#f1ece2">#F1ECE2</div>
+        <div class="swatch" style="background:#a45b3a">#A45B3A</div>
+      </div>
+      <div class="type-pair">
+        <strong>Display:</strong> Canela · GT Sectra · Recoleta Light · or Editorial New
+        <br><strong>Body:</strong> Söhne · Founders Grotesk · or system serif
+      </div>
+    </div>
+
+    <a class="pick" href="#">Pick Direction B</a>
+  </div>
+
+  <!-- ===================== C. Y2K POOL POP ===================== -->
+  <div class="col">
+    <div class="col-head">
+      <div class="col-letter">C</div>
+      <div>
+        <div class="col-name">Y2K Pool-Pop Dopamine</div>
+        <div class="col-tag">Miami · saturated · inflatable · joyful</div>
+      </div>
+    </div>
+    <p class="col-blurb">Loud, fun, scroll-stopping. Talks to gen Z + younger millennials, TikTok-native shoppers, gift-buyers. Highest impulse-buy potential, easiest to merchandise as fast cheap volume. Strongest paid-ad performance bet.</p>
+
+    <div class="asset"><img src="assets/C1_y2k_logo.jpeg" alt="Y2K logo"><div class="asset-label">Logo / Wordmark</div></div>
+    <div class="asset"><img src="assets/C2_y2k_hero.jpeg" alt="Y2K hero"><div class="asset-label">Hero / Homepage Banner</div></div>
+    <div class="asset"><img src="assets/C3_y2k_flatlay.jpeg" alt="Y2K flatlay"><div class="asset-label">Lifestyle Flatlay / Category Tile</div></div>
+
+    <div>
+      <div class="palette">
+        <div class="swatch light" style="background:#b4e83b">#B4E83B</div>
+        <div class="swatch" style="background:#ff3da2">#FF3DA2</div>
+        <div class="swatch light" style="background:#3ad8e8">#3AD8E8</div>
+        <div class="swatch light" style="background:#fff04d">#FFF04D</div>
+      </div>
+      <div class="type-pair">
+        <strong>Display:</strong> Migra · Migrate · Migra Italic · Pangram Sans Rounded · or Druk Wide
+        <br><strong>Body:</strong> ABC Diatype Rounded · Inter Rounded · or Manrope
+      </div>
+    </div>
+
+    <a class="pick" href="#">Pick Direction C</a>
+  </div>
+
+</div>
+
+<footer>
+  Generated 2026-05-23 via Grok <code>grok-imagine-image-quality</code> at $0.05/image · 9 images total · raw assets in <code>./assets/</code> · handoff spec at <code>./BRAND-SPEC.md</code> · open the asset folder to view full-res files for site integration.
+</footer>
+
+</body>
+</html>

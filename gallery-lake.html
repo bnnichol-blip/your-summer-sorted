@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Summer Sorted — Lake & Pine Production Suite</title>
+<style>
+  :root {
+    --forest: #2F5740;
+    --lake:   #4A7AAB;
+    --sun:    #E5A845;
+    --birch:  #EFEAD9;
+    --ink:    #1a2a22;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--birch); color: var(--ink);
+               font-family: 'Helvetica Neue', system-ui, -apple-system, sans-serif; }
+
+  header {
+    padding: 64px 48px 32px;
+    border-bottom: 2px solid var(--forest);
+    background: linear-gradient(180deg, var(--birch) 0%, #f5efde 100%);
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 40px;
+    color: var(--forest);
+    letter-spacing: -0.02em;
+    font-weight: 800;
+  }
+  header .sub {
+    margin: 0;
+    font-size: 14px;
+    color: var(--forest);
+    opacity: 0.7;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  header p.note {
+    margin: 24px 0 0;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 760px;
+    opacity: 0.78;
+  }
+
+  .palette { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+  .swatch {
+    width: 140px; height: 90px;
+    border-radius: 8px;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 12px;
+    color: var(--birch);
+    font-size: 11px; letter-spacing: 0.1em;
+    border: 1px solid rgba(0,0,0,0.05);
+  }
+  .swatch .hex { font-family: monospace; font-size: 13px; margin-top: 2px; }
+  .swatch.forest { background: var(--forest); }
+  .swatch.lake   { background: var(--lake);   }
+  .swatch.sun    { background: var(--sun);    color: var(--forest); }
+  .swatch.birch  { background: var(--birch);  color: var(--forest); border: 1px solid var(--forest); }
+
+  main { padding: 32px 48px 96px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+  @media (max-width: 1100px) { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(47,87,64,0.08);
+    border: 1px solid #e0d8c4;
+  }
+  .card .img-wrap {
+    background: var(--birch);
+    display: flex; align-items: center; justify-content: center;
+    min-height: 240px;
+    padding: 24px;
+  }
+  .card img { max-width: 100%; max-height: 400px; height: auto; display: block; }
+  .card .meta {
+    padding: 18px 22px 22px;
+    border-top: 1px solid #e0d8c4;
+  }
+  .card .meta .num {
+    display: inline-block;
+    font-family: monospace;
+    background: var(--forest);
+    color: var(--birch);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    margin-bottom: 8px;
+  }
+  .card .meta h3 {
+    margin: 0 0 6px;
+    color: var(--forest);
+    font-size: 18px;
+    letter-spacing: -0.01em;
+  }
+  .card .meta .use {
+    margin: 0 0 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    opacity: 0.78;
+  }
+  .card .meta .flag {
+    margin: 8px 0 0;
+    font-size: 12px;
+    color: #a55a1a;
+    padding: 6px 10px;
+    background: #fbf3e0;
+    border-left: 3px solid var(--sun);
+    border-radius: 0 4px 4px 0;
+    line-height: 1.5;
+  }
+
+  .full { grid-column: 1 / -1; }
+  .full .img-wrap { min-height: 360px; }
+  .full .img-wrap img { max-height: 560px; }
+
+  footer {
+    border-top: 1px solid #e0d8c4;
+    padding: 24px 48px 64px;
+    font-size: 13px;
+    color: var(--forest);
+    opacity: 0.7;
+  }
+  footer a { color: var(--forest); }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="sub">Brand mockup suite · 2026-05-23 · Nano Banana (gemini-2.5-flash-image)</p>
+  <h1>Your Summer Sorted</h1>
+  <p class="sub" style="margin-top: 12px; opacity: 0.55;">Lake-and-pine Americana — production suite</p>
+  <p class="note">
+    Ten brand assets generated in one batch (~$0.40 total) after Ben picked the
+    "Lake-and-pine Americana" direction over the earlier Grok 3-direction exploration
+    (retro / minimal / Y2K) in this same folder. Cabin-and-dock energy, golden hour,
+    Pendleton-meets-Bass-Pro sensibility. Intended hand-off to a second Claude Code
+    window for drop-in to a live drop-ship storefront.
+  </p>
+
+  <div class="palette">
+    <div class="swatch forest">PRIMARY · FOREST<span class="hex">#2F5740</span></div>
+    <div class="swatch lake">SECONDARY · LAKE<span class="hex">#4A7AAB</span></div>
+    <div class="swatch sun">ACCENT · SUN<span class="hex">#E5A845</span></div>
+    <div class="swatch birch">BACKGROUND · BIRCH<span class="hex">#EFEAD9</span></div>
+  </div>
+</header>
+
+<main>
+<div class="grid">
+
+  <div class="card">
+    <div class="img-wrap"><img src="assets-lake/01-logo-lockup-v1.png" alt="Logo lockup v1"></div>
+    <div class="meta">
+      <span class="num">01</span>
+      <h3>Logo lockup — stacked (v1)</h3>
+      <p class="use">Primary website lockup. Badge over script wordmark over "LAKES · COAST · SUN" subtitle. Use in site footer, about-page hero, packaging insert. Pairs with light backgrounds; ships on birch background, drop white via blend mode or transparency pass.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap"><img src="assets-lake/02-logo-lockup-v2.png" alt="Logo lockup v2"></div>
+    <div class="meta">
+      <span class="num">02</span>
+      <h3>Logo lockup — horizontal (v2)</h3>
+      <p class="use">Wide-format alternative for the site header / nav bar. Badge left, script wordmark right. "EST. 2026 · GET SORTED FOR SUMMER" support line. Use when horizontal space is the constraint (nav, email signature, business card).</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap"><img src="assets-lake/03-logo-mark.png" alt="Brand mark only"></div>
+    <div class="meta">
+      <span class="num">03</span>
+      <h3>Brand mark — no wordmark</h3>
+      <p class="use">Use for favicon, social avatars, app icon, loading spinner, cart-empty state. "YSS" monogram inside the outer ring keeps brand identity at small sizes. Crop tightly and export at multiple sizes (16, 32, 180, 512).</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap"><img src="assets-lake/10-stamp-mark.png" alt="Single-color stamp"></div>
+    <div class="meta">
+      <span class="num">10</span>
+      <h3>Single-color stamp / packaging mark</h3>
+      <p class="use">One-color forest-green stamp for packaging, hangtags, tote-bag screenprints, and "trust seal" use on cart pages. "YOUR SUMMER SORTED · EST. 2026" curves the rings. Can be inverted (white-on-forest) for dark surfaces.</p>
+    </div>
+  </div>
+
+  <div class="card full">
+    <div class="img-wrap"><img src="assets-lake/04-hero-cabin-dock.png" alt="Hero — cabin dock at golden hour"></div>
+    <div class="meta">
+      <span class="num">04</span>
+      <h3>Primary hero — cabin dock at golden hour</h3>
+      <p class="use">Homepage hero behind the headline overlay. Adirondack chair + striped towel + canvas tote + tied canoe + pine forest + sun setting. Plenty of sky on top half for headline copy. Crop to 16:9 or extend canvas if a wider banner is needed.</p>
+    </div>
+  </div>
+
+  <div class="card full">
+    <div class="img-wrap"><img src="assets-lake/09-header-banner.png" alt="Header banner — panoramic lake"></div>
+    <div class="meta">
+      <span class="num">09</span>
+      <h3>Header banner — panoramic lake</h3>
+      <p class="use">Wide banner strip for category landing pages, email headers, blog post tops. Empty negative space in upper third is intentional (overlay text goes there). The model returned a more square aspect than 3:1 — crop top + bottom on handoff, or extend canvas left/right.</p>
+      <p class="flag"><strong>Handoff flag:</strong> aspect came back ~1:1 instead of 3:1. Crop to the middle band on the live site or run an outpaint pass.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap"><img src="assets-lake/05-hero-flatlay.png" alt="Hero flat-lay"></div>
+    <div class="meta">
+      <span class="num">05</span>
+      <h3>Secondary hero — flat-lay still life</h3>
+      <p class="use">Product-section hero. Striped towel + sunscreen + sunglasses + paperback + enamel mug + pine sprig. Use on the "Shop" landing, in product collection headers, and in the "about" section.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap"><img src="assets-lake/07-category-icons.png" alt="Category icons"></div>
+    <div class="meta">
+      <span class="num">07</span>
+      <h3>Category icon set (6)</h3>
+      <p class="use">Six circular forest-green badges for the nav / category cards: swimwear, sunscreen, beach, lake, towels, accessories. Cut each badge out as an individual PNG/SVG; label below it in CSS rather than relying on the baked-in captions.</p>
+      <p class="flag"><strong>Handoff flag:</strong> the BEACH and ACCESSORIES labels did not render in the image. The icons themselves are correct — re-label all six in HTML/CSS so the typography stays consistent.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap"><img src="assets-lake/06-pattern-tile.png" alt="Pattern tile"></div>
+    <div class="meta">
+      <span class="num">06</span>
+      <h3>Repeatable pattern tile</h3>
+      <p class="use">Background pattern for hero subsections, packaging interior, email backgrounds, gift-wrap on order receipts. Forest pines + sun + waves + paddles + stars on birch. Tile by setting <code>background-repeat: repeat</code> in CSS; verify edges mesh before going live (may need a 1-tile outpaint pass if seams show).</p>
+    </div>
+  </div>
+
+  <div class="card full">
+    <div class="img-wrap"><img src="assets-lake/08-og-social-card.png" alt="OG / social share card"></div>
+    <div class="meta">
+      <span class="num">08</span>
+      <h3>Open Graph / social share card</h3>
+      <p class="use">Drop into <code>&lt;meta property="og:image"&gt;</code> and Twitter card metadata. Mark + wordmark + category line + tagline + sun-gold underline.</p>
+      <p class="flag"><strong>Handoff flag:</strong> aspect came back square-ish rather than 1200×630. Re-render at OG dimensions (1200×630) by either compositing in a layout tool or extending the canvas left/right with consistent birch background before going live.</p>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<footer>
+  Source: <code>generate-lake.py</code> · Model: <code>gemini-2.5-flash-image</code> · Cost: ~$0.40 ·
+  Generated: <strong>2026-05-23</strong> · Hand off this folder + the <code>README-lake.md</code> to the next Claude Code window.
+</footer>
+
+</body>
+</html>
